@@ -96,24 +96,43 @@ Below section is for information section
 
 .information {
     padding: 50px 15%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .randominfo {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
+    margin-bottom: 50px;
+}
+
+.holder {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.unit {
+    margin:0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .box {
-    width: 150px;
-    height: 150px;
-    border-width: 3px;
+    padding: 75px;
+    border-width: 4px;
     border-color: #3882F6;
     border-style: solid;
-    border-radius: 10px;
+    border-radius: 15px;
+    margin-bottom: 0;
 }
 
 .shitatext {
+    width: 160px;
     color:#404855;
     font-size: 18px;
+    text-align: center;
 }

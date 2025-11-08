@@ -136,3 +136,25 @@ Below section is for information section
     font-size: 18px;
     text-align: center;
 }
+
+/* 
+Below is the quote section
+*/
+
+.quote {
+    padding: 50px 15%;
+    background-color: #E5E7EB;
+}
+
+.qtext {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.author {
+    font-size: 20px;
+    color: #1F2937;
+    font-weight: 900;
+}

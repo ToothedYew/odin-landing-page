@@ -89,6 +89,31 @@ button, input[type="submit"], input[type="reset"] {
     padding: 100px 19%;
     
 }
+
 /* 
 Below section is for information section 
 */
+
+.information {
+    padding: 50px 15%;
+}
+
+.randominfo {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border-width: 3px;
+    border-color: #3882F6;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.shitatext {
+    color:#404855;
+    font-size: 18px;
+}

@@ -2,6 +2,7 @@ body {
     font-family: Roboto, sans-serif;
     display: flex;
     margin: 0;
+    flex-direction: column;
 }
 
 .header {
@@ -27,3 +28,67 @@ a {
     gap: 20px;
 }
 
+/* 
+Plug Section 
+*/
+
+.plug {
+    background-color: #1F2937;
+    display: flex;
+    align-items: center;
+    padding: 50px 15%;
+    gap: 50px;
+}
+
+.maintext{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+    margin-bottom: 0%;
+}
+
+.subtext {
+    font-size: 18px;
+    color: #E5E7EB;
+    margin-top: 0%;
+}
+
+.button1, .button2 {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 18px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-radius: 10px;
+}
+
+/*
+Source - https://stackoverflow.com/a
+Posted by Kevinleary.net, modified by community. See post 'Timeline' for change history
+Retrieved 2025-11-08, License - CC BY-SA 4.0
+*/
+
+button, input[type="submit"], input[type="reset"] {
+	background: none;
+	color: inherit;
+	border: none;
+	padding: 0;
+	font: inherit;
+	cursor: pointer;
+	outline: inherit;
+}
+
+.placeholder {
+    background-color: gray;
+    color: #E5E7EB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 19%;
+    
+}
+/* 
+Below section is for information section 
+*/

@@ -212,3 +212,15 @@ Below is the signup section
 /*
 Below is the footer section 
 */
+
+.footer {
+    padding: 30px 15%;
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    color: white;
+}

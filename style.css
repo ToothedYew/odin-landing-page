@@ -172,3 +172,31 @@ Below is the quote section
 /*
 Below is the signup section
 */
+
+.signup {
+    padding: 50px 15%;
+}
+
+.signupcontainer {
+    background-color: #3882F6;
+    width: auto;
+    height: 150px;
+    border-radius: 10px;
+}
+.signupheader {
+    font-size: 28px;
+    color: white;
+    margin: 0;
+}
+
+.signupsubtext {
+    font-size: 20px;
+    color: #d3d6cf;
+    margin: 0;
+}
+
+.button2 {
+    border-width: 2px;
+    border-color: white;
+    border-style: solid;
+}
